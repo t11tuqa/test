@@ -13,4 +13,3 @@
         avg=sum/i;
         System.out.println("avg is : "+avg);
     }
-hello 
