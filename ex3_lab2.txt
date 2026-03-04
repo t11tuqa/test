@@ -1,0 +1,15 @@
+ Scanner input = new Scanner(System.in);
+        
+        double avg,sum=0;
+        int i=0;
+        System.out.println("enter num : ");
+         double x=input.nextDouble();
+        while(x !=0){
+            sum += x;
+            i++;
+        System.out.println("enter num : ");
+        x=input.nextDouble();
+        }
+        avg=sum/i;
+        System.out.println("avg is : "+avg);
+    }
